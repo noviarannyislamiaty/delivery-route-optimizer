@@ -1,0 +1,6 @@
+seed,baseline_cost,baseline_km,baseline_vans,baseline_on_time,baseline_feasible,baseline_runtime,ils_cost,ils_km,ils_vans,ils_on_time,ils_feasible,ils_runtime,ortools_cost,ortools_km,ortools_vans,ortools_on_time,ortools_feasible,ortools_runtime
+1,1581.85,382.1,8,58.75,False,0.0,979.81,348.3,8,100.0,True,4.048,975.27,343.97,8,100.0,True,10.006
+2,1719.06,441.92,9,70.0,False,0.0,979.38,346.82,8,100.0,True,4.836,973.89,341.8,8,100.0,True,10.003
+3,1620.08,446.64,8,73.75,False,0.0,941.16,316.63,8,100.0,True,5.511,941.02,316.5,8,100.0,True,10.015
+4,1650.89,404.07,8,67.5,False,0.0,1050.94,416.61,8,100.0,True,4.069,1049.2,404.21,8,100.0,True,10.01
+5,1501.07,424.05,8,51.25,False,0.0,898.81,336.58,7,100.0,True,4.149,931.97,368.17,7,100.0,True,10.008

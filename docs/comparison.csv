@@ -1,0 +1,8 @@
+method,stops,served,unassigned,vehicles,total_km,driver_hours,on_time_pct,late_stops,max_late_min,overtime_routes,max_load_pct,total_cost,runtime_s,feasible
+baseline,80,80,0,7,417.39,54.98,67.5,26,422.3,1,100.0,1597.52,0.0,False
+nearest,80,80,0,9,553.81,25.68,100.0,0,0.0,0,100.0,1251.4,0.006,True
+nearest+ls,80,80,0,7,375.34,20.14,100.0,0,0.0,0,100.0,951.46,0.206,True
+savings,80,80,0,10,348.74,59.37,100.0,0,0.0,0,100.0,1825.54,0.002,True
+savings+ls,80,80,0,7,380.12,20.53,100.0,0,0.0,0,100.0,960.66,0.212,True
+ils,80,80,0,7,367.12,19.89,100.0,0,0.0,0,100.0,943.25,3.561,True
+ortools,80,80,0,7,373.62,19.86,100.0,0,0.0,0,100.0,945.65,10.008,True

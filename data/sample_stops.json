@@ -1,0 +1,744 @@
+{
+  "name": "synthetic-80-seed7",
+  "depot": {
+    "id": "DEPOT",
+    "lat": 45.0,
+    "lon": 7.5,
+    "open_min": 0,
+    "close_min": 600,
+    "start_clock": "08:00"
+  },
+  "fleet": {
+    "capacity": 40,
+    "max_vehicles": 20,
+    "speed_kmh": 30.0,
+    "road_factor": 1.3
+  },
+  "cost": {
+    "fixed_per_vehicle": 60.0,
+    "per_km": 0.45,
+    "per_hour": 18.0
+  },
+  "stops": [
+    {
+      "id": "S001",
+      "lat": 45.069684,
+      "lon": 7.465891,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 573,
+      "service_min": 4
+    },
+    {
+      "id": "S002",
+      "lat": 45.06802,
+      "lon": 7.53238,
+      "demand": 4,
+      "tw_start": 360,
+      "tw_end": 480,
+      "service_min": 7
+    },
+    {
+      "id": "S003",
+      "lat": 45.042268,
+      "lon": 7.537824,
+      "demand": 6,
+      "tw_start": 0,
+      "tw_end": 578,
+      "service_min": 6
+    },
+    {
+      "id": "S004",
+      "lat": 44.944351,
+      "lon": 7.542846,
+      "demand": 4,
+      "tw_start": 360,
+      "tw_end": 480,
+      "service_min": 7
+    },
+    {
+      "id": "S005",
+      "lat": 45.072948,
+      "lon": 7.521928,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 569,
+      "service_min": 8
+    },
+    {
+      "id": "S006",
+      "lat": 44.966733,
+      "lon": 7.562129,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 580,
+      "service_min": 3
+    },
+    {
+      "id": "S007",
+      "lat": 44.936932,
+      "lon": 7.562392,
+      "demand": 5,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 6
+    },
+    {
+      "id": "S008",
+      "lat": 44.942966,
+      "lon": 7.59308,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 5
+    },
+    {
+      "id": "S009",
+      "lat": 44.949066,
+      "lon": 7.601795,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 566,
+      "service_min": 7
+    },
+    {
+      "id": "S010",
+      "lat": 44.949228,
+      "lon": 7.407501,
+      "demand": 3,
+      "tw_start": 480,
+      "tw_end": 569,
+      "service_min": 6
+    },
+    {
+      "id": "S011",
+      "lat": 44.948966,
+      "lon": 7.579767,
+      "demand": 5,
+      "tw_start": 480,
+      "tw_end": 574,
+      "service_min": 3
+    },
+    {
+      "id": "S012",
+      "lat": 44.957979,
+      "lon": 7.558741,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 578,
+      "service_min": 3
+    },
+    {
+      "id": "S013",
+      "lat": 44.940512,
+      "lon": 7.621998,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 560,
+      "service_min": 8
+    },
+    {
+      "id": "S014",
+      "lat": 44.950724,
+      "lon": 7.554592,
+      "demand": 1,
+      "tw_start": 480,
+      "tw_end": 576,
+      "service_min": 4
+    },
+    {
+      "id": "S015",
+      "lat": 44.948839,
+      "lon": 7.562529,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 575,
+      "service_min": 4
+    },
+    {
+      "id": "S016",
+      "lat": 44.978262,
+      "lon": 7.400374,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 4
+    },
+    {
+      "id": "S017",
+      "lat": 44.928861,
+      "lon": 7.597412,
+      "demand": 3,
+      "tw_start": 360,
+      "tw_end": 480,
+      "service_min": 8
+    },
+    {
+      "id": "S018",
+      "lat": 45.074926,
+      "lon": 7.561907,
+      "demand": 1,
+      "tw_start": 480,
+      "tw_end": 567,
+      "service_min": 6
+    },
+    {
+      "id": "S019",
+      "lat": 45.095599,
+      "lon": 7.515206,
+      "demand": 6,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 3
+    },
+    {
+      "id": "S020",
+      "lat": 45.073505,
+      "lon": 7.589617,
+      "demand": 1,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 8
+    },
+    {
+      "id": "S021",
+      "lat": 44.960337,
+      "lon": 7.514578,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 584,
+      "service_min": 3
+    },
+    {
+      "id": "S022",
+      "lat": 44.966224,
+      "lon": 7.522186,
+      "demand": 3,
+      "tw_start": 480,
+      "tw_end": 583,
+      "service_min": 5
+    },
+    {
+      "id": "S023",
+      "lat": 44.934108,
+      "lon": 7.565244,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 5
+    },
+    {
+      "id": "S024",
+      "lat": 44.941676,
+      "lon": 7.559702,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 572,
+      "service_min": 6
+    },
+    {
+      "id": "S025",
+      "lat": 44.967737,
+      "lon": 7.586516,
+      "demand": 1,
+      "tw_start": 0,
+      "tw_end": 576,
+      "service_min": 3
+    },
+    {
+      "id": "S026",
+      "lat": 44.945459,
+      "lon": 7.563002,
+      "demand": 6,
+      "tw_start": 360,
+      "tw_end": 480,
+      "service_min": 7
+    },
+    {
+      "id": "S027",
+      "lat": 45.092235,
+      "lon": 7.425401,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 563,
+      "service_min": 5
+    },
+    {
+      "id": "S028",
+      "lat": 45.07193,
+      "lon": 7.506339,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 6
+    },
+    {
+      "id": "S029",
+      "lat": 44.943093,
+      "lon": 7.586832,
+      "demand": 4,
+      "tw_start": 480,
+      "tw_end": 571,
+      "service_min": 3
+    },
+    {
+      "id": "S030",
+      "lat": 45.078609,
+      "lon": 7.549032,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 571,
+      "service_min": 3
+    },
+    {
+      "id": "S031",
+      "lat": 44.903438,
+      "lon": 7.482739,
+      "demand": 6,
+      "tw_start": 360,
+      "tw_end": 480,
+      "service_min": 3
+    },
+    {
+      "id": "S032",
+      "lat": 44.960573,
+      "lon": 7.595147,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 572,
+      "service_min": 4
+    },
+    {
+      "id": "S033",
+      "lat": 44.967462,
+      "lon": 7.591229,
+      "demand": 6,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 4
+    },
+    {
+      "id": "S034",
+      "lat": 44.964632,
+      "lon": 7.6089,
+      "demand": 1,
+      "tw_start": 0,
+      "tw_end": 571,
+      "service_min": 3
+    },
+    {
+      "id": "S035",
+      "lat": 44.926752,
+      "lon": 7.542214,
+      "demand": 3,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 6
+    },
+    {
+      "id": "S036",
+      "lat": 44.963381,
+      "lon": 7.600218,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 8
+    },
+    {
+      "id": "S037",
+      "lat": 44.937932,
+      "lon": 7.606372,
+      "demand": 2,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 6
+    },
+    {
+      "id": "S038",
+      "lat": 45.069801,
+      "lon": 7.593709,
+      "demand": 2,
+      "tw_start": 360,
+      "tw_end": 480,
+      "service_min": 7
+    },
+    {
+      "id": "S039",
+      "lat": 44.941723,
+      "lon": 7.559573,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 7
+    },
+    {
+      "id": "S040",
+      "lat": 44.907633,
+      "lon": 7.545654,
+      "demand": 3,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 4
+    },
+    {
+      "id": "S041",
+      "lat": 45.007234,
+      "lon": 7.560407,
+      "demand": 6,
+      "tw_start": 0,
+      "tw_end": 581,
+      "service_min": 5
+    },
+    {
+      "id": "S042",
+      "lat": 44.95361,
+      "lon": 7.579668,
+      "demand": 1,
+      "tw_start": 480,
+      "tw_end": 573,
+      "service_min": 4
+    },
+    {
+      "id": "S043",
+      "lat": 44.955908,
+      "lon": 7.561177,
+      "demand": 2,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 6
+    },
+    {
+      "id": "S044",
+      "lat": 45.059604,
+      "lon": 7.505942,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 577,
+      "service_min": 4
+    },
+    {
+      "id": "S045",
+      "lat": 44.939017,
+      "lon": 7.563646,
+      "demand": 1,
+      "tw_start": 0,
+      "tw_end": 569,
+      "service_min": 8
+    },
+    {
+      "id": "S046",
+      "lat": 45.028983,
+      "lon": 7.536964,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 579,
+      "service_min": 8
+    },
+    {
+      "id": "S047",
+      "lat": 45.052458,
+      "lon": 7.472546,
+      "demand": 1,
+      "tw_start": 480,
+      "tw_end": 575,
+      "service_min": 7
+    },
+    {
+      "id": "S048",
+      "lat": 44.95151,
+      "lon": 7.588183,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 572,
+      "service_min": 4
+    },
+    {
+      "id": "S049",
+      "lat": 44.915573,
+      "lon": 7.561562,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 563,
+      "service_min": 8
+    },
+    {
+      "id": "S050",
+      "lat": 44.955938,
+      "lon": 7.561579,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 577,
+      "service_min": 4
+    },
+    {
+      "id": "S051",
+      "lat": 44.951535,
+      "lon": 7.597179,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 8
+    },
+    {
+      "id": "S052",
+      "lat": 44.998143,
+      "lon": 7.629418,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 8
+    },
+    {
+      "id": "S053",
+      "lat": 44.958539,
+      "lon": 7.529947,
+      "demand": 6,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 7
+    },
+    {
+      "id": "S054",
+      "lat": 44.947009,
+      "lon": 7.561634,
+      "demand": 3,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 3
+    },
+    {
+      "id": "S055",
+      "lat": 44.939872,
+      "lon": 7.556151,
+      "demand": 5,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 5
+    },
+    {
+      "id": "S056",
+      "lat": 44.963412,
+      "lon": 7.521629,
+      "demand": 6,
+      "tw_start": 0,
+      "tw_end": 579,
+      "service_min": 8
+    },
+    {
+      "id": "S057",
+      "lat": 44.95313,
+      "lon": 7.621603,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 567,
+      "service_min": 3
+    },
+    {
+      "id": "S058",
+      "lat": 45.033007,
+      "lon": 7.52312,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 582,
+      "service_min": 6
+    },
+    {
+      "id": "S059",
+      "lat": 44.975901,
+      "lon": 7.557159,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 4
+    },
+    {
+      "id": "S060",
+      "lat": 44.934807,
+      "lon": 7.596886,
+      "demand": 3,
+      "tw_start": 120,
+      "tw_end": 240,
+      "service_min": 4
+    },
+    {
+      "id": "S061",
+      "lat": 45.089628,
+      "lon": 7.548179,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 563,
+      "service_min": 8
+    },
+    {
+      "id": "S062",
+      "lat": 44.955378,
+      "lon": 7.536961,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 576,
+      "service_min": 8
+    },
+    {
+      "id": "S063",
+      "lat": 45.068599,
+      "lon": 7.542923,
+      "demand": 1,
+      "tw_start": 0,
+      "tw_end": 574,
+      "service_min": 3
+    },
+    {
+      "id": "S064",
+      "lat": 44.95079,
+      "lon": 7.568403,
+      "demand": 5,
+      "tw_start": 480,
+      "tw_end": 573,
+      "service_min": 6
+    },
+    {
+      "id": "S065",
+      "lat": 45.090987,
+      "lon": 7.561172,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 565,
+      "service_min": 4
+    },
+    {
+      "id": "S066",
+      "lat": 45.103831,
+      "lon": 7.517925,
+      "demand": 1,
+      "tw_start": 0,
+      "tw_end": 561,
+      "service_min": 7
+    },
+    {
+      "id": "S067",
+      "lat": 44.956931,
+      "lon": 7.493255,
+      "demand": 5,
+      "tw_start": 0,
+      "tw_end": 583,
+      "service_min": 3
+    },
+    {
+      "id": "S068",
+      "lat": 44.946162,
+      "lon": 7.51099,
+      "demand": 1,
+      "tw_start": 480,
+      "tw_end": 575,
+      "service_min": 8
+    },
+    {
+      "id": "S069",
+      "lat": 44.909257,
+      "lon": 7.465084,
+      "demand": 2,
+      "tw_start": 480,
+      "tw_end": 563,
+      "service_min": 8
+    },
+    {
+      "id": "S070",
+      "lat": 44.953037,
+      "lon": 7.572553,
+      "demand": 5,
+      "tw_start": 480,
+      "tw_end": 575,
+      "service_min": 3
+    },
+    {
+      "id": "S071",
+      "lat": 44.952239,
+      "lon": 7.577885,
+      "demand": 2,
+      "tw_start": 0,
+      "tw_end": 571,
+      "service_min": 6
+    },
+    {
+      "id": "S072",
+      "lat": 44.922837,
+      "lon": 7.538258,
+      "demand": 1,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 4
+    },
+    {
+      "id": "S073",
+      "lat": 45.042652,
+      "lon": 7.364158,
+      "demand": 5,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 4
+    },
+    {
+      "id": "S074",
+      "lat": 44.945384,
+      "lon": 7.457321,
+      "demand": 3,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 4
+    },
+    {
+      "id": "S075",
+      "lat": 44.959571,
+      "lon": 7.574185,
+      "demand": 4,
+      "tw_start": 240,
+      "tw_end": 360,
+      "service_min": 8
+    },
+    {
+      "id": "S076",
+      "lat": 44.922584,
+      "lon": 7.486762,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 8
+    },
+    {
+      "id": "S077",
+      "lat": 44.945424,
+      "lon": 7.581247,
+      "demand": 6,
+      "tw_start": 360,
+      "tw_end": 480,
+      "service_min": 3
+    },
+    {
+      "id": "S078",
+      "lat": 44.944559,
+      "lon": 7.506272,
+      "demand": 4,
+      "tw_start": 0,
+      "tw_end": 578,
+      "service_min": 4
+    },
+    {
+      "id": "S079",
+      "lat": 44.953177,
+      "lon": 7.525908,
+      "demand": 1,
+      "tw_start": 0,
+      "tw_end": 120,
+      "service_min": 6
+    },
+    {
+      "id": "S080",
+      "lat": 44.912238,
+      "lon": 7.439768,
+      "demand": 3,
+      "tw_start": 0,
+      "tw_end": 564,
+      "service_min": 6
+    }
+  ]
+}
